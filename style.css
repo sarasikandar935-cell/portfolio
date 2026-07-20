@@ -1,43 +1,256 @@
+
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-}
-
-body{
-    font-family:Arial, sans-serif;
-    background:#f4f4f4;
-    text-align:center;
-    padding-top:100px;
-}
-
-h1{
-    color:#0077cc;
-    font-size:50px;
-    margin-bottom:20px;
-}
-
-h2{
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+    }
+    
+    body{
+    background:#f5f7fb;
     color:#333;
-    margin-bottom:20px;
-}
-
-p{
+    line-height:1.7;
+    }
+    
+    .container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    }
+    
+    /* Header */
+    
+    header{
+    background:#fff;
+    position:sticky;
+    top:0;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    z-index:1000;
+    }
+    
+    header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+    }
+    
+    .logo{
+    color:#2563eb;
+    font-size:30px;
+    font-weight:700;
+    }
+    
+    nav a{
+    text-decoration:none;
+    margin-left:25px;
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+    }
+    
+    nav a:hover{
+    color:#2563eb;
+    }
+    
+    /* Hero */
+    
+    .hero{
+    padding:120px 0;
+    text-align:center;
+    background:linear-gradient(to right,#ffffff,#eef4ff);
+    }
+    
+    .hero h4{
+    color:#2563eb;
     font-size:20px;
+    margin-bottom:10px;
+    }
+    
+    .hero h1{
+    font-size:55px;
+    margin-bottom:10px;
+    }
+    
+    .hero h3{
+    font-size:28px;
     color:#666;
-    margin-bottom:30px;
-}
-
-button{
-    background:#0077cc;
-    color:white;
-    border:none;
-    padding:15px 35px;
+    margin-bottom:20px;
+    }
+    
+    .hero p{
+    max-width:700px;
+    margin:auto;
     font-size:18px;
+    color:#666;
+    }
+    
+    /* Buttons */
+    
+    .buttons{
+    margin-top:35px;
+    }
+    
+    .btn,
+    .btn2{
+    display:inline-block;
+    padding:14px 28px;
+    text-decoration:none;
     border-radius:8px;
-    cursor:pointer;
-}
-
-button:hover{
-    background:#005fa3;
-}
+    margin:10px;
+    font-weight:600;
+    transition:.3s;
+    }
+    
+    .btn{
+    background:#2563eb;
+    color:white;
+    }
+    
+    .btn:hover{
+    background:#1d4ed8;
+    }
+    
+    .btn2{
+    border:2px solid #2563eb;
+    color:#2563eb;
+    }
+    
+    .btn2:hover{
+    background:#2563eb;
+    color:white;
+    }
+    
+    /* Sections */
+    
+    section{
+    padding:80px 0;
+    }
+    
+    section h2{
+    text-align:center;
+    font-size:38px;
+    color:#2563eb;
+    margin-bottom:35px;
+    }
+    
+    #about p{
+    text-align:center;
+    max-width:850px;
+    margin:auto;
+    font-size:18px;
+    }
+    
+    /* Skills */
+    
+    .skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+    gap:20px;
+    }
+    
+    .skill{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    font-weight:600;
+    transition:.3s;
+    }
+    
+    .skill:hover{
+    transform:translateY(-8px);
+    }
+    
+    /* Projects */
+    
+    .cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    }
+    
+    .card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+    }
+    
+    .card:hover{
+    transform:translateY(-8px);
+    }
+    
+    .card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+    }
+    
+    .card p{
+    margin-bottom:20px;
+    }
+    
+    .card a{
+    display:inline-block;
+    padding:10px 20px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    }
+    
+    /* Contact */
+    
+    #contact{
+    text-align:center;
+    }
+    
+    #contact a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:600;
+    }
+    
+    /* Footer */
+    
+    footer{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+    }
+    
+    /* Mobile */
+    
+    @media(max-width:768px){
+    
+    header .container{
+    flex-direction:column;
+    }
+    
+    nav{
+    margin-top:15px;
+    }
+    
+    nav a{
+    display:block;
+    margin:10px;
+    }
+    
+    .hero h1{
+    font-size:40px;
+    }
+    
+    .hero h3{
+    font-size:22px;
+    }
+    
+    section h2{
+    font-size:30px;
+    }
+    
+    }
